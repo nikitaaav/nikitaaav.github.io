@@ -16,12 +16,16 @@
         <div class="container">
             <div class="nav-brand">NV</div>
             <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Главная</a></li>
-                <li><a href="#about" class="nav-link">О себе</a></li>
-                <li><a href="#skills" class="nav-link">Навыки</a></li>
-                <li><a href="#experience" class="nav-link">Опыт</a></li>
-                <li><a href="#contact" class="nav-link">Контакты</a></li>
+                <li><a href="#home" class="nav-link" data-i18n="nav.home">Главная</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">О себе</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Навыки</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Опыт</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a></li>
             </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="ru">RU</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
             <div class="hamburger">
                 <span></span>
                 <span></span>
@@ -37,17 +41,17 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <h1 class="hero-title">
-                        <span class="wave">👋</span> Привет, я
-                        <span class="gradient-text">Никита Волков</span>
+                        <span class="wave">👋</span> <span data-i18n="hero.greeting">Привет, я</span>
+                        <span class="gradient-text" data-i18n="hero.name">Никита Волков</span>
                     </h1>
                     <h2 class="hero-subtitle">Go Developer | Backend Engineer</h2>
-                    <p class="hero-description">
+                    <p class="hero-description" data-i18n="hero.description">
                         Разрабатываю высоконагруженные распределённые системы в RU-CENTER.
                         Строю фундамент для роста до Senior и выше через изучение system design и distributed systems.
                     </p>
                     <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Связаться со мной</a>
-                        <a href="#experience" class="btn btn-secondary">Мой опыт</a>
+                        <a href="#contact" class="btn btn-primary" data-i18n="hero.contact">Связаться со мной</a>
+                        <a href="#experience" class="btn btn-secondary" data-i18n="hero.experience">Мой опыт</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -58,7 +62,7 @@
                         <div class="profile-info">
                             <div class="status-badge">
                                 <span class="status-dot"></span>
-                                Открыт к предложениям
+                                <span data-i18n="hero.status">Открыт к предложениям</span>
                             </div>
                         </div>
                     </div>
@@ -106,39 +110,39 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2 class="section-title">О себе</h2>
+            <h2 class="section-title" data-i18n="about.title">О себе</h2>
             <div class="about-content">
                 <div class="about-card">
                     <div class="about-icon">🎓</div>
-                    <h3>Образование</h3>
-                    <p>Студент 3-го курса Финансового университета при Правительстве РФ</p>
-                    <span class="about-detail">Программная инженерия • С 2023 года</span>
+                    <h3 data-i18n="about.education.title">Образование</h3>
+                    <p data-i18n="about.education.description">Студент 3-го курса Финансового университета при Правительстве РФ</p>
+                    <span class="about-detail" data-i18n="about.education.detail">Программная инженерия • С 2023 года</span>
                 </div>
                 <div class="about-card">
                     <div class="about-icon">💼</div>
-                    <h3>Опыт</h3>
-                    <p>В коммерческой разработке с 2023 года</p>
-                    <span class="about-detail">Go Developer в RU-CENTER • 2025-2026</span>
+                    <h3 data-i18n="about.experience.title">Опыт</h3>
+                    <p data-i18n="about.experience.description">В коммерческой разработке с 2023 года</p>
+                    <span class="about-detail" data-i18n="about.experience.detail">Go Developer в RU-CENTER • 2025-2026</span>
                 </div>
                 <div class="about-card">
                     <div class="about-icon">🚀</div>
-                    <h3>Фокус</h3>
-                    <p>System Design и Distributed Systems</p>
-                    <span class="about-detail">Путь к Senior уровню и выше</span>
+                    <h3 data-i18n="about.focus.title">Фокус</h3>
+                    <p data-i18n="about.focus.description">System Design и Distributed Systems</p>
+                    <span class="about-detail" data-i18n="about.focus.detail">Путь к Senior уровню и выше</span>
                 </div>
             </div>
             <div class="about-stats">
                 <div class="stat-item">
                     <span class="stat-number">20</span>
-                    <span class="stat-label">Лет</span>
+                    <span class="stat-label" data-i18n="about.stats.age">Лет</span>
                 </div>
                 <div class="stat-item">
                     <span class="stat-number">3+</span>
-                    <span class="stat-label">Года опыта</span>
+                    <span class="stat-label" data-i18n="about.stats.experience">Года опыта</span>
                 </div>
                 <div class="stat-item">
                     <span class="stat-number">B2</span>
-                    <span class="stat-label">Английский</span>
+                    <span class="stat-label" data-i18n="about.stats.english">Английский</span>
                 </div>
             </div>
         </div>
@@ -147,7 +151,7 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title">Технические навыки</h2>
+            <h2 class="section-title" data-i18n="skills.title">Технические навыки</h2>
             <div class="skills-grid">
                 <div class="skill-category">
                     <h3 class="category-title">Backend & Languages</h3>
@@ -202,16 +206,16 @@
     <!-- Interests Section -->
     <section class="interests">
         <div class="container">
-            <h2 class="section-title">Сферы интересов</h2>
-            <p class="interests-subtitle">Области, которые меня вдохновляют и мотивируют развиваться</p>
+            <h2 class="section-title" data-i18n="interests.title">Сферы интересов</h2>
+            <p class="interests-subtitle" data-i18n="interests.subtitle">Области, которые меня вдохновляют и мотивируют развиваться</p>
             <div class="interests-grid">
                 <div class="interest-card" data-interest="highload">
                     <div class="interest-icon-wrapper">
                         <div class="interest-icon">⚡</div>
                         <div class="interest-glow"></div>
                     </div>
-                    <h3>Highload Systems</h3>
-                    <p>Проектирование и разработка высоконагруженных систем, способных обрабатывать миллионы запросов. Оптимизация производительности, масштабирование и работа с большими объемами данных.</p>
+                    <h3 data-i18n="interests.highload.title">Highload Systems</h3>
+                    <p data-i18n="interests.highload.description">Проектирование и разработка высоконагруженных систем, способных обрабатывать миллионы запросов. Оптимизация производительности, масштабирование и работа с большими объемами данных.</p>
                     <div class="interest-tags">
                         <span>Scalability</span>
                         <span>Performance</span>
@@ -224,7 +228,7 @@
                         <div class="interest-glow"></div>
                     </div>
                     <h3>FinTech</h3>
-                    <p>Финансовые технологии и инновации в банковской сфере. Разработка надежных платежных систем, работа с транзакциями и обеспечение безопасности финансовых операций.</p>
+                    <p data-i18n="interests.fintech.description">Финансовые технологии и инновации в банковской сфере. Разработка надежных платежных систем, работа с транзакциями и обеспечение безопасности финансовых операций.</p>
                     <div class="interest-tags">
                         <span>Payments</span>
                         <span>Security</span>
@@ -236,8 +240,8 @@
                         <div class="interest-icon">📈</div>
                         <div class="interest-glow"></div>
                     </div>
-                    <h3>Инвестиции</h3>
-                    <p>Изучение финансовых рынков, стратегий инвестирования и анализа активов. Интерес к алгоритмической торговле и применению ML для финансовых прогнозов.</p>
+                    <h3 data-i18n="interests.investments.title">Инвестиции</h3>
+                    <p data-i18n="interests.investments.description">Изучение финансовых рынков, стратегий инвестирования и анализа активов. Интерес к алгоритмической торговле и применению ML для финансовых прогнозов.</p>
                     <div class="interest-tags">
                         <span>Trading</span>
                         <span>Analytics</span>
@@ -251,7 +255,7 @@
     <!-- Experience Section -->
     <section id="experience" class="experience">
         <div class="container">
-            <h2 class="section-title">Опыт работы</h2>
+            <h2 class="section-title" data-i18n="experience.title">Опыт работы</h2>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
@@ -261,7 +265,7 @@
                             <span class="timeline-date">2025 - 2026</span>
                         </div>
                         <h4 class="timeline-company">RU-CENTER (nic.ru)</h4>
-                        <p class="timeline-description">
+                        <p class="timeline-description" data-i18n="experience.job1.description">
                             Разработка высоконагруженных backend-сервисов на Go. 
                             Работа с микросервисной архитектурой, Kafka, PostgreSQL, Redis.
                             Настройка мониторинга и observability с Prometheus и Grafana.
@@ -279,10 +283,10 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Коммерческая разработка</h3>
+                            <h3 data-i18n="experience.job2.title">Коммерческая разработка</h3>
                             <span class="timeline-date">2023 - 2024</span>
                         </div>
-                        <p class="timeline-description">
+                        <p class="timeline-description" data-i18n="experience.job2.description">
                             Начало карьеры в коммерческой разработке. 
                             Изучение backend-разработки, работа с базами данных, 
                             освоение DevOps практик и инструментов.
@@ -296,19 +300,19 @@
     <!-- Hobbies Section -->
     <section class="hobbies">
         <div class="container">
-            <h2 class="section-title">Увлечения</h2>
+            <h2 class="section-title" data-i18n="hobbies.title">Увлечения</h2>
             <div class="hobbies-grid">
                 <div class="hobby-card">
                     <div class="hobby-icon">⛷️</div>
-                    <h3>Горные лыжи</h3>
+                    <h3 data-i18n="hobbies.skiing">Горные лыжи</h3>
                 </div>
                 <div class="hobby-card">
                     <div class="hobby-icon">🏐</div>
-                    <h3>Волейбол</h3>
+                    <h3 data-i18n="hobbies.volleyball">Волейбол</h3>
                 </div>
                 <div class="hobby-card">
                     <div class="hobby-icon">🚴</div>
-                    <h3>Велосипед</h3>
+                    <h3 data-i18n="hobbies.cycling">Велосипед</h3>
                 </div>
             </div>
         </div>
@@ -317,8 +321,8 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Свяжитесь со мной</h2>
-            <p class="contact-description">
+            <h2 class="section-title" data-i18n="contact.title">Свяжитесь со мной</h2>
+            <p class="contact-description" data-i18n="contact.description">
                 Открыт к интересным предложениям и новым проектам. 
                 Буду рад обсудить возможности сотрудничества!
             </p>
@@ -350,11 +354,12 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Никита Волков. Все права защищены.</p>
-            <p class="footer-subtext">Сделано с 💙 и кофе</p>
+            <p>&copy; 2026 <span data-i18n="hero.name">Никита Волков</span>. <span data-i18n="footer.rights">Все права защищены.</span></p>
+            <p class="footer-subtext" data-i18n="footer.made">Сделано с 💙 и кофе</p>
         </div>
     </footer>
 
+    <script src="translations.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
